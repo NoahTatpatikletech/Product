@@ -1,0 +1,9 @@
+import sys
+
+shoe = float(sys.argv[1])
+clothes = float(sys.argv[2])
+smartphone = float(sys.argv[3])
+smartwatch = float(sys.argv[4])
+
+total = shoe + clothes + smartphone + smartwatch
+print("Total Price: ", total)
